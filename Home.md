@@ -6,13 +6,13 @@ Canvanoid will be a clone of the Arkanoid game.
 The name comes from the choice of using canvas instead of SVG for all the drawing.
 
 ## Steps
-1. **Done!**: A basic canvas with a board and a moving ball.
-2. **Done!**: The ball collides correctly on the board sides.
-3. **Done!**: Add another element, so the ball can also collide with it.
-4. **Done!**: This element is the Vaus (or paddle), and will move on key press events. 
-5. **Done!**: Add bricks. Bricks have a life (number of hits) and collision. Removed when life is 0.
-6. Change of bouncing angle and speed when ball hits the Vaus.
-7. Balls are deleted if go beneath the paddle, and reseted for a new game.
+1. **Done!** : A basic canvas with a board and a moving ball.
+2. **Done!** : The ball collides correctly on the board sides.
+3. **Done!** : Add another element, so the ball can also collide with it.
+4. **Done!** : This element is the Vaus (or paddle), and will move on key press events. 
+5. **Done!** : Add bricks. Bricks have a life (number of hits) and collision. Removed when life is 0.
+6. Change the bouncing angle and speed of the ball when it hits the Vaus.
+7. Balls are deleted if they go beneath the paddle, and reseted for a new game.
 8. After three balls are lost, the canvas will show a "GAME OVER" sign.
 9. Next level appears when the bricks are cleared.
 10. A big "YOU WON!" sign appears if all levels are cleared.
