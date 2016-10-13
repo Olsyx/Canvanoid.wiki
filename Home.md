@@ -10,7 +10,7 @@ The name comes from the choice of using canvas instead of SVG for all the drawin
 2. The ball collides correctly on the board sides. - Done!
 3. Add another element, so the ball can also collide with it. - Done!
 4. This element is the Vaus (or paddle), and will move on key press events. - Done!
-5. Add bricks. Bricks have a life (number of hits) and collision. Bricks are removed when life is 0. - Done!
+5. Add bricks. Bricks have a life (number of hits) and collision. Removed when life is 0. - Done!
 6. Change of bouncing angle and speed when ball hits the Vaus.
 7. Balls are deleted if go beneath the paddle, and reseted for a new game.
 8. After three balls are lost, the canvas will show a "GAME OVER" sign.
@@ -18,3 +18,7 @@ The name comes from the choice of using canvas instead of SVG for all the drawin
 10. A big "YOU WON!" sign appears if all levels are cleared.
 11. Last level, with the DOH boss and its firing, deadly projectiles. 
 12. Nice sprites for the paddle, the ball and the bricks.
+
+## Structure of the game
+
+## Collision
