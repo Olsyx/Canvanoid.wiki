@@ -35,14 +35,15 @@ Spawning from Solid:
 Balls are not considered solid and are passed as a value for the solids to detect collision. Thus, two balls would not collide (but could be implemented by just extending Solid and overriding the drawing functions).
 
 ## Collision
-To detect collision, every solid object must check every ball on the board. It will take its (x,y) coords and radius, and put it against its own.
-If both bounding boxes intersect, to proper handle collision, the object must determine if the ball comes from top, bottom, left or right.
+To detect collision, every solid object must check every ball on the board. 
+A fake bounding box for the ball is used, using its (x,y) coords and radius, and putting it against the solid's own bounding box.
+Shoudl they intersect, to properly handle collision, the solid must determine the side of the box the ball hit.
 This is done by checking the last position of the ball.
 * If lastY - ballRadius > solidY + solidH => then it hit the bottom.
 * If lastY + ballRadius < solidY => then it hit the top.
 * If lastX + ballRadius < solidX => then it hit the left side.
 * If lastX - ballRadius > solidX + solidW => then it hit the right side.
 
-Then, the ball is repositioned so it never overlaps but rather touches the BBox of the collided solid, for aesthetic purposes.
+Then, the ball is redirectioned by flipping its movement vector as needed, and repositioned so it never overlaps but rather touches the BBox of the collided solid, for aesthetic purposes.
 
 What do we accomplish with this? We avoid recursion check on the collision. There is a known problem where the object might hit several objects on one frame, which means several recursions to calculate the next position of the ball. By checking its last position, we know exactly where it came from. After the vector is reoriented, the next iteration will check and fix the vector again, for it will collide with the second object. And so on, and so on.
