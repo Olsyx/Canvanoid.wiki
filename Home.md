@@ -27,9 +27,9 @@ The main of the game is _canvanoid.js_. It contains the _reset_, _main_, _update
 
 These objects are _Solid_, _Brick_, _Board_, _Vaus_ and _Ball_. They have been programmed using Object Oriented Design, using Solid as a basic parent to hold collision detection and rectangled-shaped similarities.
 
-Solid -> Board (changes collision detection to be outward instead of inward).
-     |-> Brick (adds life loosing after collision).
-     |-> Vaus  (adds key listeners and changes balls' angles after collision). 
+* Board: changes collision detection to be outwards (the ball can not go outside of the range) instead of inwards.
+* Brick: adds life loosing after collision.
+* Vaus: adds key listeners and changes balls' angles after collision. 
 
 
 
