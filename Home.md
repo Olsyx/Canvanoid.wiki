@@ -19,7 +19,7 @@ The name comes from the choice of using canvas instead of SVG for all the drawin
 11. Next level appears when the bricks are cleared.
 12. A big "YOU WON!" sign appears if all levels are cleared.
 13. Last level, with the DOH boss and its firing, deadly projectiles. 
-14. **Done!** :Nice sprites for the paddle, the ball and the bricks.
+14. **Done!** : Nice sprites for the paddle, the ball and the bricks.
 
 ## Structure of the game
 
