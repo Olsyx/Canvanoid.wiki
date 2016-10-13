@@ -23,9 +23,14 @@ The name comes from the choice of using canvas instead of SVG for all the drawin
 
 Executing _index.html_ will open the game. Its content is the canvas and a small launching script.
 
-_canvanoid.js_ is the main. It contains the _reset_, _main_, _update_ and _draw_ head functions. It creates all the objects we will work with to program the game.
+The main of the game is _canvanoid.js_. It contains the _reset_, _main_, _update_ and _draw_ head functions. It creates all the objects we will work with to program the game.
 
-This objects are _Solid_, _Brick_, _Board_, _Vaus_ and _Ball_.
+These objects are _Solid_, _Brick_, _Board_, _Vaus_ and _Ball_. They have been programmed using Object Oriented Design, using Solid as a basic parent to hold collision detection and rectangled-shaped similarities.
+
+Solid -> Board (changes collision detection to be outward instead of inward).
+     |-> Brick (adds life loosing after collision).
+     |-> Vaus  (adds key listeners and changes balls' angles after collision). 
+
 
 
 ## Collision
