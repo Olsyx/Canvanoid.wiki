@@ -14,7 +14,7 @@ The name comes from the choice of using canvas instead of SVG for all the drawin
 6. Change the bouncing angle and speed of the ball when it hits the Vaus.
 7. Balls are deleted if they go beneath the paddle, and reseted for a new game.
 8. After three balls are lost, the canvas will show a "GAME OVER" sign.
-9. **Done!** :Different types of bricks, with different values for a score.
+9. **Done!** : Different types of bricks, with different values for a score.
 10. **Done!** : Sequence of levels.
 11. Next level appears when the bricks are cleared.
 12. A big "YOU WON!" sign appears if all levels are cleared.
