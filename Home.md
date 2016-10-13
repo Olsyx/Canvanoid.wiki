@@ -21,4 +21,11 @@ The name comes from the choice of using canvas instead of SVG for all the drawin
 
 ## Structure of the game
 
+Executing _index.html_ will open the game. Its content is the canvas and a small launching script.
+
+_canvanoid.js_ is the main. It contains the _reset_, _main_, _update_ and _draw_ head functions. It creates all the objects we will work with to program the game.
+
+This objects are _Solid_, _Brick_, _Board_, _Vaus_ and _Ball_.
+
+
 ## Collision
